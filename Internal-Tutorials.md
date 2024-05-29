@@ -42,7 +42,7 @@ export default {
 };
 
 export const DefaultNavBar = {
-    render: () => <NavBar />, // this function specifies how we want to render this variant of the component
+    render: () => <NavBar />, // this function specifies hot to render a variant
 };
 ```
 
