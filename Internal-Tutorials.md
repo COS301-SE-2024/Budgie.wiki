@@ -52,4 +52,6 @@ We can then start the storybook server through the Nx extension or run:
 nx run shared-budgie-components:storybook
 ```
 
+For more on Storybook see the docs [here](https://storybook.js.org/docs/get-started)
+
 
