@@ -9,6 +9,9 @@ Heres how we can generate a new component with the name **navbar** in the **shar
 ```shell
 nx g @nx/next:component navbar --project=shared-budgie-components
 # Nx uses "-" instead of forward slashes when specifying project locations
+
+#we can also generate pages for our next app with:
+nx g @nx/next:page my-new-page --directory=dir-where-to-place-the-page
 ```
 
 Choosing CSS as our styling option and derived path will generate the following files:
