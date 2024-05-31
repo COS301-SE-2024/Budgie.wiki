@@ -6,9 +6,7 @@ All Branches will be prefixed with with the intended use for the branch for exam
 
 Commits will follow [conventional commits.](https://www.conventionalcommits.org/en/v1.0.0/)
 
-The General format is `<type>[<scope>]:description`
-
-for example `feat(SignIn):added sign in functionality`
+The General format is `<type>[<scope>]:description` for example `feat(SignIn):added sign in functionality`
 
 the valid types for our repo will be `fix, feat, chore, docs, test`
 
